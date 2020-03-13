@@ -27,6 +27,10 @@ Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midi
   SYSTEM EXCLUSIVE
   TONE DATA=ENA
   ```
+#### Select Normal Mode
+The `Operational Memory` mode will prevent sysex messages from being received.
+
+1. Tap `Normal` to exit Operational Memory, if it's enabled.
 
 #### Sysex Modes
 The CZ-1 can receive two different styles of sysex data.
