@@ -15,7 +15,7 @@
 ### Write patches via sysex
 #### Configure the CZ-1 to receive sysex messages
 Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midiox-cz1-send/):
-- Tap `MIDI` > `Down`
+- Tap `MIDI` > `Down` to navigate to the sysex screen.
 - Your screen should read 
   ```
   SYSTEM EXCLUSIVE
