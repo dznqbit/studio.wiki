@@ -15,14 +15,14 @@
 ### Write patches via sysex
 #### Configure the CZ-1 to receive sysex messages
 Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midiox-cz1-send/):
-- Tap `MIDI` > `Down` to navigate to the sysex screen.
-- Your screen should read 
+1. Tap `MIDI` > `Down` to navigate to the sysex screen.
+1. Your screen should read 
   ```
   SYSTEM EXCLUSIVE
   TONE DATA=DIS
   ```
-- Tap `▲` to enable sysex receive.
-- Screen should read
+3. Tap `▲` to enable sysex receive.
+4. Screen should read
   ```
   SYSTEM EXCLUSIVE
   TONE DATA=ENA
@@ -32,4 +32,4 @@ Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midi
 The CZ-1 can receive two different styles of sysex data.
 
 1. **Bulk Export**: this is a package of 64 patches, written immediately, overwriting whatever patches previously existed.
-2. **Patch Preview**: this is a single-patch preview mode that writes to some limbo. You can preview the patch in this limbo, and if you like it you may save it (eg `WRITE` > `A1`).
+1. **Patch Preview**: this is a single-patch preview mode that writes to some limbo. You can preview the patch in this limbo, and if you like it you may save it (eg `WRITE` > `A1`).
