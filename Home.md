@@ -12,7 +12,7 @@
 - Write patches via sysex
 
 ## CZ-1
-### Write patches via sysex
+### Receive patches via sysex
 #### Configure the CZ-1 to receive sysex messages
 Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midiox-cz1-send/):
 1. Tap `MIDI` > `Down` to navigate to the sysex screen.
