@@ -1,6 +1,8 @@
 ## Routing and Configuration
 #### SP1200
-- Apparently you can't do multi-pitch via MIDI :(
+- can receive song position information
+- cannot receive pattern change info
+- cannot do multi-pitch via MIDI :(
 
 ## Synthesizers
 #### CZ-1
