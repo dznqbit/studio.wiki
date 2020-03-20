@@ -1,3 +1,7 @@
+## Routing and Configuration
+#### SP1200
+- Apparently you can't do multi-pitch via MIDI :(
+
 ## Synthesizers
 #### CZ-1
 - Write patches via sysex
