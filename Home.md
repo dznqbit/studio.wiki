@@ -45,10 +45,16 @@ The CZ-1 can receive two different styles of sysex data.
 1. **Patch Preview**: this is a single-patch preview mode that writes to some limbo. You can preview the patch in this limbo, and if you like it you may save it (eg `WRITE` > `A1`).
 
 ## DX7
+### Write Patch
+1. Choose target bank.
+1. Hold the `STORE` button. 
+1. Select target patch, using the `1-32` button if necessary.
+1. Tap `YES`.
+
 ### Receive patches via sysex
 #### Disable memory protect
 Tap `EDIT` > `14`, select `INT` and tap `-1/OFF`
 
 #### Receive MIDI Dump
-1. Select Grey Matter bank for overwriting
-2. Play sysex file
+1. Select Grey Matter bank for overwriting.
+2. Play sysex file.
