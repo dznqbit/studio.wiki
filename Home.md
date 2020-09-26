@@ -19,7 +19,7 @@
 
 ## CZ-1
 ### Receive patches via sysex
-#### Configure the CZ-1 to receive sysex messages
+#### Enable sysex messages
 Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midiox-cz1-send/):
 1. Tap `MIDI` > `Down` to navigate to the sysex screen.
 1. Your screen should read 
@@ -43,3 +43,12 @@ The CZ-1 can receive two different styles of sysex data.
 
 1. **Bulk Export**: this is a package of 64 patches, written immediately, overwriting whatever patches previously existed.
 1. **Patch Preview**: this is a single-patch preview mode that writes to some limbo. You can preview the patch in this limbo, and if you like it you may save it (eg `WRITE` > `A1`).
+
+## DX7
+### Receive patches via sysex
+#### Disable memory protect
+Tap `EDIT` > `14`, select `INT` and tap `-1/OFF`
+
+#### Receive MIDI Dump
+1. Select Grey Matter bank for overwriting
+2. Play sysex file
