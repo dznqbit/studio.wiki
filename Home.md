@@ -6,12 +6,6 @@
 - [Write Current Patch](#write-current-patch-dx-7)
 - [Receive sysex](#receive-sysex-dx-7)
 
-#### Kiwi 106
-- Write patches via sysex
-
-#### Wavestation
-- Write patches via sysex
-
 ## CZ-1
 ### Receive sysex (CZ-1)
 #### Enable sysex messages
