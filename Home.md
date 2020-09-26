@@ -10,7 +10,7 @@
 - Write patches via sysex
 
 #### DX7
-- Write patches via sysex
+- [Receive sysex](#receive-sysex-dx-7)
 
 #### Kiwi 106
 - Write patches via sysex
@@ -52,7 +52,7 @@ The CZ-1 can receive two different styles of sysex data.
 1. Select target patch, using the `1-32` button if necessary.
 1. Tap `YES`.
 
-### Receive patches via sysex DX-7
+### Receive sysex (DX-7)
 #### Disable memory protect
 Tap `EDIT` > `14`, select `INT` and tap `-1/OFF`
 
