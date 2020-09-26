@@ -1,15 +1,9 @@
-## Routing and Configuration
-#### SP1200
-- can receive song position information
-- cannot receive pattern change info
-- cannot do multi-pitch via MIDI :(
-
 ## Synthesizers
 #### CZ-1
 - [Receive sysex](#receive-sysex-cz-1)
-- Write patches via sysex
 
 #### DX7
+- [Write Current Patch](#write-current-patch-dx-7)
 - [Receive sysex](#receive-sysex-dx-7)
 
 #### Kiwi 106
@@ -46,7 +40,7 @@ The CZ-1 can receive two different styles of sysex data.
 1. **Patch Preview**: this is a single-patch preview mode that writes to some limbo. You can preview the patch in this limbo, and if you like it you may save it (eg `WRITE` > `A1`).
 
 ## DX7
-### Write Current Patch DX-7
+### Write Current Patch (DX-7)
 1. Choose target bank.
 1. Hold the `STORE` button. 
 1. Select target patch, using the `1-32` button if necessary.
@@ -59,3 +53,9 @@ Tap `EDIT` > `14`, select `INT` and tap `-1/OFF`
 #### Receive MIDI Dump
 1. Select Grey Matter bank for overwriting.
 2. Play sysex file.
+
+## Routing and Configuration
+#### SP1200
+- can receive song position information
+- cannot receive pattern change info
+- cannot do multi-pitch via MIDI :(
