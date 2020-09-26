@@ -6,6 +6,7 @@
 
 ## Synthesizers
 #### CZ-1
+- [Receive sysex](#receive-sysex-cz-1)
 - Write patches via sysex
 
 #### DX7
@@ -18,7 +19,7 @@
 - Write patches via sysex
 
 ## CZ-1
-### CZ-1 Receive patches via sysex
+### Receive sysex (CZ-1)
 #### Enable sysex messages
 Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midiox-cz1-send/):
 1. Tap `MIDI` > `Down` to navigate to the sysex screen.
