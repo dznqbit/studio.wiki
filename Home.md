@@ -18,7 +18,7 @@
 - Write patches via sysex
 
 ## CZ-1
-### Receive patches via sysex
+### CZ-1 Receive patches via sysex
 #### Enable sysex messages
 Per [This article](https://www.kasploosh.com/cz/13549-how_to_transfer_sysex/midiox-cz1-send/):
 1. Tap `MIDI` > `Down` to navigate to the sysex screen.
@@ -51,7 +51,7 @@ The CZ-1 can receive two different styles of sysex data.
 1. Select target patch, using the `1-32` button if necessary.
 1. Tap `YES`.
 
-### Receive patches via sysex
+### DX-7 Receive patches via sysex
 #### Disable memory protect
 Tap `EDIT` > `14`, select `INT` and tap `-1/OFF`
 
