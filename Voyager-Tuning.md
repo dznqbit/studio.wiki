@@ -1,8 +1,8 @@
+# Preparation
+- Raise the panel to its full upright position and prop it up so that you can open the back panel while you work
+- Remove the five screws from across the back panel and open the synth
+
 # Osc 1 tuning & scaling info
-
-Here is the info you should need in order to adjust the tuning of oscillator 1 on your Voyager.
-
-First you will need something with which to prop up the chassis so that you can open the back panel while you work. I recommend a stack of books or similar, about 3” thick. Raise the panel to its full upright position and slide your prop under the back so that the panel will rest in a vertical position. Now you can remove the five screws from across the back panel and open the synth.
 
 I have attached a diagram which has the relevant adjustment points highlighted in a lovely shade of blue. There are two multi-turn trimmers (RT1 and RT2), which are tall and boxy with a brass turnscrew at the top, and there is one single-turn trimmer (RP9) which is a squat boxy item with a recessed plastic turning adjustment. The latter, RP9, is the adjustment for the keyboard tracking of oscillator 1. This is the first thing to adjust.
 
