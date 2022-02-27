@@ -1,4 +1,4 @@
-Osc 1 tuning & scaling info
+# Osc 1 tuning & scaling info
 
 Here is the info you should need in order to adjust the tuning of oscillator 1 on your Voyager.
 
@@ -21,7 +21,7 @@ Now play up two octaves on the keyboard; it will probably sound wretched. Very c
 
 This completes the calibration of oscillator 1.
 
-Osc 2 tuning and scaling info
+# Osc 2 tuning and scaling info
 
 Follow the same procedure as with Oscillator 1 to set up the Voyager for proper tuning: Go to the Edit menu and select "Init. Defaults," press Enter, cursor to Yes and press Enter. This will set all of the oscillators to (what should be) unison tuning, all set to Squarewave. By default only oscillator 1 will be turned on. 
 Next, go back to the Edit menu and select "Pitch Bend amount" and set the pitch bend to Off. This ensures that pitch bend does not inadvertently affect your tuning. Before you begin to make any changes to the tuning, be sure that your Voyager has been turned on and running for 30 to 60 minutes, so that it can reach a stable operating temperature.
@@ -41,9 +41,7 @@ Now play up two octaves on the keyboard. Very carefully, as it's quite sensitive
 
 At this point, Oscillator 2 should be in tune.
 
-
-
-Osc 3 tuning and scaling info
+# Osc 3 tuning and scaling info
 
 Here is the info you should need in order to adjust the tuning of oscillator 3 on your Voyager.
 
