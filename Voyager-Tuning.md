@@ -4,19 +4,23 @@
 
 # Osc 1 tuning & scaling info
 
-I have attached a diagram which has the relevant adjustment points highlighted in a lovely shade of blue. There are two multi-turn trimmers (RT1 and RT2), which are tall and boxy with a brass turnscrew at the top, and there is one single-turn trimmer (RP9) which is a squat boxy item with a recessed plastic turning adjustment. The latter, RP9, is the adjustment for the keyboard tracking of oscillator 1. This is the first thing to adjust.
+I have attached a diagram which has the relevant adjustment points highlighted in a lovely shade of blue.
 
-Here is how to set up the Voyager for proper tuning: Go to the Edit menu and select “Init. Defaults,” press Enter, cursor to Yes and press Enter. This will set all of the oscillators to (what should be) unison tuning, all set to Squarewave. By default only oscillator 1 will be turned on. 
-Next, go back to the Edit menu and select “Pitch Bent amount” – set the pitch bend to Off. This ensures that pitch bend does not inadvertently affect your tuning.
-Go to the Mixer section of the control panel and switch off Oscillator 1, and switch on oscillator 2. Do not adjust the oscillator 2 or 3 “fine tune” controls; leave them be so that your tuning is not thrown off by accident.
-Hook up your synth to a tuner and use only the master Fine Tune control (lower left of the control panel next to the Glide rate knob) to adjust the master tuning until oscillator 2 is in proper tune. We tune to the low “E” on the keyboard, and then test the keyboard scaling by playing the “E” two octaves up on the keyboard. Generally if this interval is set correctly, then there is very little error across the rest of the keyboard. 
-So, once you have determined that oscillators 2 and 3 are properly tuned, set the switches in the mixer section so that oscillators 2 and 3 are both turned off and only oscillator 1 is on. 
+There are two multi-turn trimmers (RT1 and RT2), which are tall and boxy with a brass turnscrew at the top, and there is one single-turn trimmer (RP9) which is a squat boxy item with a recessed plastic turning adjustment. The latter, RP9, is the adjustment for the keyboard tracking of oscillator 1. This is the first thing to adjust.
+
+Here is how to set up the Voyager for proper tuning: 
+- Go to the Edit menu and select “Init. Defaults,” press Enter, cursor to Yes and press Enter. This will set all of the oscillators to (what should be) unison tuning, all set to Squarewave. By default only oscillator 1 will be turned on. 
+- Next, go back to the Edit menu and select “Pitch Bent amount” – set the pitch bend to Off. This ensures that pitch bend does not inadvertently affect your tuning.
+- Go to the Mixer section of the control panel and switch off Oscillator 1, and switch on oscillator 2. Do not adjust the oscillator 2 or 3 “fine tune” controls; leave them be so that your tuning is not thrown off by accident.
+- Hook up your synth to a tuner and use only the master Fine Tune control (lower left of the control panel next to the Glide rate knob) to adjust the master tuning until oscillator 2 is in proper tune. We tune to the low “E” on the keyboard, and then test the keyboard scaling by playing the “E” two octaves up on the keyboard. Generally if this interval is set correctly, then there is very little error across the rest of the keyboard. 
+- So, once you have determined that oscillators 2 and 3 are properly tuned, set the switches in the mixer section so that oscillators 2 and 3 are both turned off and only oscillator 1 is on. 
 
 Play the low “E” and check the tuner; is Oscillator 1 in tune? Also, you could turn on oscillator 2 and listen for beating between the oscillators. If Oscillator 1 is not in tune at low E, then we need to make a few adjustments before setting the keyboard scaling. First, adjust the multi-turn trimmer RT2 until oscillator 1 is bang-on pitch at low E. it can help to set the Gate switch on the control panel to On/Ext. so that the note will continue to play while you make adjustments.
+
 Next, set the Oscillator 1 Octave switch on the panel to 2’. Play the same low E key on the keyboard and check the tuning. If it is not in tune (should be E5, I think), adjust the multi-turn trimmer RT1 until oscillator 1 is exactly in tune at the 2’ octave setting. Now switch back to 8’ on oscillator 1 and play the low E key and adjust RT2 if necessary to tune in E3 on your tuner. You may need to go back and forth a time or two between the above steps; when you are finished you should have an oscillator that is in tune at all of the octave settings when playing the same low E key. A note: if the tuning is OK on all lower octaves but it is not correct at the 1’ setting, you can adjust the single-turn trimmer RP11 to correct this.
 
-
 OK, so now Oscillator 1 is in tune and can be scaled to the keyboard. Turn on Oscillator 2 and listen to be sure that oscillators 1 and 2 are still in unison on the low E. Do not adjust the tuning of oscillator 2! If the two oscillators are not quite in unison, adjust RT2 until they are.
+
 Now play up two octaves on the keyboard; it will probably sound wretched. Very carefully, as it’s quite sensitive, adjust the single-turn trimmer RP9 until oscillators 1 and 2 are in unison again. This will, unfortunately, have some effect on the Osc.1 Range adjustment, so you should play the low E again and see if the oscillators have drifted apart a bit. At this point you might want to switch off oscillator 2 and listen only to oscillator 1 as you fine-tune the adjustments. You will want to alternate between playing the low E and the E two octaves above it… use RT2 to adjust the low E to be in tune, and RP9 (with the utmost delicacy as it is so fiddly) to scale the keyboard such that the high E is in tune. Through all of these adjustments, do not change the panel knobs in any way apart from switching the various oscillators on and off using the mixer section.
 
 This completes the calibration of oscillator 1.
